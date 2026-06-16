@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Editing video, together — accessible version | UCL × Senses Hub</title>
+<meta name="description" content="An accessible, screen-reader-friendly version of our poster about collaborative, AI-assisted video editing for creators with visual impairments.">
+<style>
+  :root{
+    --purple:#5a4e80; --purple-deep:#4a3d6e; --tint:#f1eef8; --ink:#161616; --muted:#444;
+  }
+  *{ box-sizing:border-box; }
+  html{ -webkit-text-size-adjust:100%; }
+  body{
+    margin:0; font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;
+    color:var(--ink); background:#fff; line-height:1.6; font-size:1.125rem;
+  }
+  .skip{ position:absolute; left:-999px; top:0; background:#000; color:#fff; padding:.6rem 1rem; z-index:10; }
+  .skip:focus{ left:.5rem; top:.5rem; }
+  main{ max-width:46rem; margin:0 auto; padding:1.5rem 1.25rem 4rem; }
+  .kicker{ text-transform:uppercase; letter-spacing:.08em; font-weight:700; color:var(--purple);
+           font-size:.95rem; margin:1.5rem 0 .25rem; }
+  h1{ font-size:2.2rem; line-height:1.15; margin:.2rem 0 .6rem; letter-spacing:-.01em; }
+  .lead{ font-size:1.2rem; color:var(--muted); margin:0 0 1.5rem; }
+  h2{ font-size:1.5rem; margin:2.2rem 0 .6rem; color:var(--purple-deep); }
+  h3{ font-size:1.15rem; margin:1.2rem 0 .3rem; }
+  p{ margin:.5rem 0; }
+  img{ max-width:100%; height:auto; border-radius:.5rem; display:block; margin:1rem 0; }
+  figure{ margin:1.25rem 0; }
+  figcaption{ font-size:.95rem; color:var(--muted); margin-top:.4rem; }
+  blockquote{ margin:1rem 0; padding:.4rem 0 .4rem 1.1rem; border-left:4px solid var(--purple);
+              font-style:italic; font-size:1.2rem; }
+  blockquote cite{ display:block; font-style:normal; font-size:.95rem; color:var(--muted); margin-top:.4rem; }
+  ol.steps{ list-style:none; padding:0; counter-reset:step; }
+  ol.steps>li{ counter-increment:step; position:relative; background:var(--tint); border-radius:.6rem;
+               padding:1rem 1.1rem 1rem 3.4rem; margin:.7rem 0; }
+  ol.steps>li::before{ content:counter(step); position:absolute; left:1rem; top:1rem;
+               width:1.7rem; height:1.7rem; border-radius:50%; background:var(--purple); color:#fff;
+               font-weight:700; display:flex; align-items:center; justify-content:center; }
+  .triad{ display:flex; flex-wrap:wrap; gap:.5rem; margin:.6rem 0 0; padding:0; list-style:none; }
+  .triad li{ flex:1 1 8rem; text-align:center; font-weight:700; color:var(--purple-deep);
+             background:#fff; border:1px solid #d9d2ea; border-radius:.4rem; padding:.5rem; }
+  .note{ font-size:.95rem; color:var(--muted); border-top:1px solid #e5e5e5; margin-top:2.5rem; padding-top:1rem; }
+  a{ color:#2a2a85; }
+  @media (prefers-contrast:more){ body{ color:#000; } .lead,.note,blockquote cite,figcaption{ color:#222; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<main id="content">
+
+  <p class="kicker">For creators with visual impairments</p>
+  <h1>Editing video, together.</h1>
+  <p class="lead">AI-assisted, collaborative editing that puts creators with visual impairments in the
+  director's seat — directing their helpers and AI, not handing over control.</p>
+
+  <p><strong>This is the accessible version of our printed poster.</strong> It contains the same content,
+  structured for screen readers and easy reading.</p>
+
+  <figure>
+    <img src="assets/hero.jpg" alt="A creator with a visual impairment sits beside their sighted helper at a table. The helper holds a phone running the editing app while they work on a video together. (Faces are blurred for privacy.)">
+    <figcaption>A creator and their helper editing together. Faces are blurred for privacy.</figcaption>
+  </figure>
+
+  <h2>The problem</h2>
+  <p>Making videos is easy. Editing them isn't — editing is deeply visual, so creators with visual
+  impairments have had to hand control to someone else.</p>
+  <blockquote>“I wouldn't trust myself to edit on my own — I don't have the visual sense.”
+    <cite>— Blind creator, Nairobi</cite></blockquote>
+
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li>
+      <h3>AI describes every scene</h3>
+      <p>So the creator knows what's in their own footage — in as much detail as they want. For example:
+      “Musicians sit in a rehearsal room with microphones, instruments, and tangled cables across the floor.”</p>
+    </li>
+    <li>
+      <h3>The creator directs</h3>
+      <p>On every scene, they choose how much to lean on whom:</p>
+      <ul class="triad"><li>Edit by myself</li><li>Ask AI</li><li>Ask my helper</li></ul>
+    </li>
+    <li>
+      <h3>Co-edit the same timeline, live</h3>
+      <p>Creator and helper work the same video at once, each on their own device — changes sync in
+      realtime. Plain-language edits like “rotate scene 2 so the musicians are upright” or “trim the slow
+      opening” just work.</p>
+      <figure>
+        <img src="assets/two_phones.jpg" alt="An overhead view of two phones side by side on a table, both running the editing app during a live co-editing session.">
+        <figcaption>Two phones, two people, one shared edit — in real time.</figcaption>
+      </figure>
+    </li>
+    <li>
+      <h3>Export the finished video</h3>
+      <p>One tap renders a finished video file, ready to post.</p>
+    </li>
+  </ol>
+
+  <h2>Why it's different</h2>
+  <p>Not solo independence — <strong>interdependence</strong>. The creator holds the story; the AI brings
+  description; the helper brings sight. Each contributes what the others can't.</p>
+
+  <h2>Why it matters</h2>
+  <blockquote>“Now you and your helper are more in control — I have the idea of what's going on and what
+  should be edited.” <cite>— Blind creator, Nairobi</cite></blockquote>
+  <p>Built with <strong>10 creator–helper pairs</strong> in Nairobi (UCL × Senses Hub). Grounded in
+  <strong>CHI 2026</strong> research on disability collaboration.</p>
+
+  <p class="note">University College London · UCL Interaction Centre · Global Disability Innovation Hub.
+  Session photography used with participants' consent. Faces are blurred and names are not shown.</p>
+
+</main>
+</body>
+</html>
